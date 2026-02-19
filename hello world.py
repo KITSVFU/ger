@@ -1,0 +1,6 @@
+print ("hello world")
+print ("salem")
+print ("привет мир")
+print ("дорообо дойдум")
+print ("hello world")
+print ("hello world")
